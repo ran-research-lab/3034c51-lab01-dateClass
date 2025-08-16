@@ -63,6 +63,4 @@ bool Date::same(const Date &d) const {
     return (year == d.year && month == d.month && day == d.day);
 }
 
-const std::string Date::toString() const {
-    return monthNames[month-1] + " " + std::to_string(day) + ", " + std::to_string(year);
-}
+
